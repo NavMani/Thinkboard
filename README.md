@@ -6,11 +6,6 @@ The application is containerized using Docker, reverse proxied through Nginx, se
 
 ---
 
-## 🌐 Live Demo
-
-https://thinkboard.navjotsingh.online
-
----
 
 ## ✨ Features
 
